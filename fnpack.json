@@ -1,0 +1,184 @@
+{
+  "schema_version": "2",
+  "source_info": {
+    "name": "CHRPLUS 应用源",
+    "author": "CHRPLUS",
+    "homepage": "https://github.com/upchr/FnDepot",
+    "description": "个人维护的飞牛 fnOS 第三方应用源"
+  },
+  "apps": {
+    "toolsplus": {
+      "display_name": "ToolsPlus",
+      "desc": "便签速记、轻量级多设备定时任务管理及结果消息通知。\n基于Vue3和Python3构建，旨在解决多设备、任务管理记忆困难的痛点，可配置工作流处理任务。\n注意：本项目默认需要 16688 端口才可正常工作。\n体验地址：https://upchr.github.io/mytool，默认密码：mytool123",
+      "platform": [
+        "all"
+      ],
+      "categories": [
+        "系统工具"
+      ],
+      "icon_url": "./toolsplus/ICON.PNG",
+      "preview_urls": [
+        "./toolsplus/Preview/1.png",
+        "./toolsplus/Preview/2.png",
+        "./toolsplus/Preview/3.png",
+        "./toolsplus/Preview/4.png",
+        "./toolsplus/Preview/5.png",
+        "./toolsplus/Preview/6.png",
+        "./toolsplus/Preview/7.png",
+        "./toolsplus/Preview/8.png"
+      ],
+      "readme_url": "./toolsplus/README.md",
+      "bug_report_url": "https://github.com/upchr/FnDepot/issues",
+      "maintainer": "CHRPLUS",
+      "maintainer_url": "https://github.com/upchr/mytool",
+      "distributor": "CHRPLUS",
+      "distributor_url": "https://github.com/upchr/FnDepot",
+      "run_as": "package",
+      "install_type": "",
+      "is_docker": true,
+      "service_port": "16688",
+      "releases": {
+        "3.6.6": {
+          "changelog": "已适配 x86 和 arm 版飞牛；其余更新细节见 GitHub。",
+          "updated_at": "2026-09-18T04:57:05Z",
+          "packages": {
+            "all": {
+              "download_url": "./toolsplus/toolsplus_3.6.6.fpk",
+              "sha256": "6f54dc44ccd37da4aebfd6159a7f3ca67c707c2dc8637bae3db063bc3fa0ee88",
+              "size": 484833
+            }
+          }
+        },
+        "3.6.7": {
+          "changelog": "便签、定时任务管理（v3.6.7）",
+          "updated_at": "2026-11-06T03:59:10Z",
+          "packages": {
+            "all": {
+              "download_url": "./toolsplus/toolsplus_3.6.7.fpk",
+              "sha256": "9607c39007024f5619e7a9ae07025820fa30bd119e343468bfba22154850d3a3",
+              "size": 484842
+            }
+          }
+        }
+      }
+    },
+    "meow": {
+      "display_name": "猫窝 Meow",
+      "desc": "跨端影视客户端：手机、电脑、电视、NAS 同源同进度，支持弹幕、直播与片库。<br>• 一套配置四端通用，进度跨端同步<br>• 支持 WebDAV / SMB / 本地片库与海报刮削，播不动的按需转码<br>• 弹幕多源聚合，直播支持 IPTV 与站点<br>• iOS：iPhone 端内完整 JVM，全本地出源（IPA 需自签侧载）<br>• 不内置影片或源，装后在「设置 → 搜索与源」导入<br><a target='_blank' rel='noopener' href='https://upchr.github.io/meow/'>使用说明</a> · <a target='_blank' rel='noopener' href='https://github.com/upchr/meow'>项目主页</a>",
+      "platform": [
+        "x86",
+        "arm"
+      ],
+      "categories": [
+        "影音娱乐",
+        "AI赋能",
+        "生活服务"
+      ],
+      "icon_url": "./meow/ICON.PNG",
+      "readme_url": "./meow/README.md",
+      "preview_urls": [
+        "./meow/Preview/1.png",
+        "./meow/Preview/2.png",
+        "./meow/Preview/3.png",
+        "./meow/Preview/4.png",
+        "./meow/Preview/5.png"
+      ],
+      "bug_report_url": "https://github.com/upchr/meow/issues",
+      "maintainer": "CHRPLUS",
+      "maintainer_url": "https://github.com/upchr/meow",
+      "distributor": "CHRPLUS",
+      "distributor_url": "https://github.com/upchr/FnDepot",
+      "run_as": "package",
+      "install_type": "",
+      "is_docker": false,
+      "service_port": "30010",
+      "releases": {
+        "1.2.24": {
+          "changelog": "1. PC：Python 运行时插件装上后无法启动的问题已修复\n2. PC：插件启动失败会留下日志，便于定位问题",
+          "updated_at": "2026-11-26T23:29:16Z",
+          "os_min_version": "1.2.0",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.2.24/meow_1.2.24_x86.fpk",
+              "sha256": "d7b7e69e15bd3331b55a58521a847f1820815fcbc3f848e904137c50f2f8ecf4",
+              "size": 37946040
+            },
+            "arm": {
+              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.2.24/meow_1.2.24_arm.fpk",
+              "sha256": "af963319dbfdbefefb7bf1249b927d8ddbcb402a8ab3b4968cd8f692ea633c94",
+              "size": 36895597
+            }
+          }
+        },
+        "1.2.25": {
+          "changelog": "1. 本机插件列表固定顺序，Node 运行时更名「Node 环境」，状态旁标 JS / PY\n2. PC：Python 源可用（此前运行时被 JS 占用，只报「只支持 .js」）\n3. 运行时端口顺延后自动重新对接，.js 转发不再断链\n4. 飞牛：安装包内置 JS / Python 运行时，NAS 上两类源都能用\n5. TV：内置 JS 运行时兼容 CatVod 形态的源，端口固定不再随机\n6. Docker：drpy 镜像升级，容器部署的 .js 源恢复可用",
+          "updated_at": "2026-11-27T02:12:18Z",
+          "os_min_version": "1.2.0",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.2.25/meow_1.2.25_x86.fpk",
+              "sha256": "35d310e4cf1821772af739c88b823cb004a15012c770c693ed971ed1c7cef4b6",
+              "size": 45391946
+            },
+            "arm": {
+              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.2.25/meow_1.2.25_arm.fpk",
+              "sha256": "9555c01ad0acfe7c73182d97fd0e57867fa6331c0ef59477e656c263901f2144",
+              "size": 43733351
+            }
+          }
+        },
+        "1.2.26": {
+          "changelog": "1. NAS 等低性能设备上 .js 源首次搜索超时的问题已修复\n2. 运行时探活通过时自动解除熔断，脚本源不再整批失效",
+          "updated_at": "2026-11-27T02:58:11Z",
+          "os_min_version": "1.2.0",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.2.26/meow_1.2.26_x86.fpk",
+              "sha256": "a04fdc91197bd9358b0d94ca63b91d524f322b35ec0279226c5326d08cfb614c",
+              "size": 45391945
+            },
+            "arm": {
+              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.2.26/meow_1.2.26_arm.fpk",
+              "sha256": "e78ee2c9bd859d789edb572ff1e95054f1e7f943152ba1c7a76205328642146e",
+              "size": 43731723
+            }
+          }
+        },
+        "1.2.27": {
+          "changelog": "1. JS 运行时按 CPU 核数分配工作线程，低配 NAS 不再因内存吃满而超时\n2. Python 运行时不再在探测期间卡住其它请求，两类源可同时正常搜索\n3. 弱设备上运行时探活的判定放宽，脚本源不再被整批跳过",
+          "updated_at": "2026-11-27T03:34:00Z",
+          "os_min_version": "1.2.0",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.2.27/meow_1.2.27_x86.fpk",
+              "sha256": "4c5ace1fd839de2a1451c8fd7e2946063a85f39b997dec8c3db0896a3b6036fa",
+              "size": 45391203
+            },
+            "arm": {
+              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.2.27/meow_1.2.27_arm.fpk",
+              "sha256": "6788c91dde4f488526ba9093694b1dfc10ae15f5148699f4ee6338e7860f7406",
+              "size": 43733296
+            }
+          }
+        },
+        "1.2.28": {
+          "changelog": "1. 弹幕匹配更准：多源候选统一打分，衍生剧和剧场版降权，集数不足不再硬夹\n2. 腾讯弹幕「几十秒有、几十秒空」的时间轴错位已修复\n3. 弹幕缓存加版本门，旧的错位数据自动失效并重新获取\n4. 弹幕取源避开上游限流，切到第二集不再只剩几十条\n5. 日志面板能看到后端 500 与转码失败的完整原因\n6. 高频请求不再刷屏日志，慢请求（3 秒以上）自动留痕",
+          "updated_at": "2026-11-27T06:46:09Z",
+          "os_min_version": "1.2.0",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.2.28/meow_1.2.28_x86.fpk",
+              "sha256": "87b620daa137671468b8f855ff012b5f350c2d97fdd1bea5fc4ae469ec21592b",
+              "size": 45409318
+            },
+            "arm": {
+              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.2.28/meow_1.2.28_arm.fpk",
+              "sha256": "945ca0fed191d6dd36fc35baf30cc0b2c38ece0c9974bafb2be1d2c8dd9bbe70",
+              "size": 43744050
+            }
+          }
+        }
+      }
+    }
+  }
+}
