@@ -93,23 +93,6 @@
       "is_docker": false,
       "service_port": "30010",
       "releases": {
-        "1.2.24": {
-          "changelog": "1. PC：Python 运行时插件装上后无法启动的问题已修复\n2. PC：插件启动失败会留下日志，便于定位问题",
-          "updated_at": "2026-11-26T23:29:16Z",
-          "os_min_version": "1.2.0",
-          "packages": {
-            "x86": {
-              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.2.24/meow_1.2.24_x86.fpk",
-              "sha256": "d7b7e69e15bd3331b55a58521a847f1820815fcbc3f848e904137c50f2f8ecf4",
-              "size": 37946040
-            },
-            "arm": {
-              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.2.24/meow_1.2.24_arm.fpk",
-              "sha256": "af963319dbfdbefefb7bf1249b927d8ddbcb402a8ab3b4968cd8f692ea633c94",
-              "size": 36895597
-            }
-          }
-        },
         "1.2.25": {
           "changelog": "1. 本机插件列表固定顺序，Node 运行时更名「Node 环境」，状态旁标 JS / PY\n2. PC：Python 源可用（此前运行时被 JS 占用，只报「只支持 .js」）\n3. 运行时端口顺延后自动重新对接，.js 转发不再断链\n4. 飞牛：安装包内置 JS / Python 运行时，NAS 上两类源都能用\n5. TV：内置 JS 运行时兼容 CatVod 形态的源，端口固定不再随机\n6. Docker：drpy 镜像升级，容器部署的 .js 源恢复可用",
           "updated_at": "2026-11-27T02:12:18Z",
@@ -175,6 +158,23 @@
               "download_url": "https://github.com/upchr/meow/releases/download/release-v1.2.28/meow_1.2.28_arm.fpk",
               "sha256": "945ca0fed191d6dd36fc35baf30cc0b2c38ece0c9974bafb2be1d2c8dd9bbe70",
               "size": 43744050
+            }
+          }
+        },
+        "1.3.0": {
+          "changelog": "1. iOS：片库与网盘视频原生播放（VLCKit），后台保播、进度恢复、锁屏控制齐了\n2. 运行时分层：.js 与 .py 各连各的引擎互不拖累，TV 的 .py 源恢复可用\n3. 弹幕：多源统一打分更准，腾讯时间轴修复，切集不再被上游限流截断\n4. 日志面板能看到后端 500 与转码失败的完整原因，慢请求自动留痕\n5. 插件升级链路修复：装脚本运行时自动带 Node，Docker 运行时镜像不再漏发\n6. 插件命名统一（引擎叫运行时、业务包叫组件），更新中心补齐 Python 运行时",
+          "updated_at": "2026-11-27T14:05:59Z",
+          "os_min_version": "1.2.0",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.3.0/meow_1.3.0_x86.fpk",
+              "sha256": "a716df5a21acd311930cd86e723da19a10852ca857b5f427e088d6a64b0528b0",
+              "size": 45415983
+            },
+            "arm": {
+              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.3.0/meow_1.3.0_arm.fpk",
+              "sha256": "be090d3a8c8969b660a3bde052126006ae6379c61da05b47339c07c1aea460fc",
+              "size": 43750863
             }
           }
         }
