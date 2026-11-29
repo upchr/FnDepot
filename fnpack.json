@@ -93,23 +93,6 @@
       "is_docker": false,
       "service_port": "30010",
       "releases": {
-        "1.2.27": {
-          "changelog": "1. JS 运行时按 CPU 核数分配工作线程，低配 NAS 不再因内存吃满而超时\n2. Python 运行时不再在探测期间卡住其它请求，两类源可同时正常搜索\n3. 弱设备上运行时探活的判定放宽，脚本源不再被整批跳过",
-          "updated_at": "2026-11-27T03:34:00Z",
-          "os_min_version": "1.2.0",
-          "packages": {
-            "x86": {
-              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.2.27/meow_1.2.27_x86.fpk",
-              "sha256": "4c5ace1fd839de2a1451c8fd7e2946063a85f39b997dec8c3db0896a3b6036fa",
-              "size": 45391203
-            },
-            "arm": {
-              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.2.27/meow_1.2.27_arm.fpk",
-              "sha256": "6788c91dde4f488526ba9093694b1dfc10ae15f5148699f4ee6338e7860f7406",
-              "size": 43733296
-            }
-          }
-        },
         "1.2.28": {
           "changelog": "1. 弹幕匹配更准：多源候选统一打分，衍生剧和剧场版降权，集数不足不再硬夹\n2. 腾讯弹幕「几十秒有、几十秒空」的时间轴错位已修复\n3. 弹幕缓存加版本门，旧的错位数据自动失效并重新获取\n4. 弹幕取源避开上游限流，切到第二集不再只剩几十条\n5. 日志面板能看到后端 500 与转码失败的完整原因\n6. 高频请求不再刷屏日志，慢请求（3 秒以上）自动留痕",
           "updated_at": "2026-11-27T06:46:09Z",
@@ -175,6 +158,23 @@
               "download_url": "https://github.com/upchr/meow/releases/download/release-v1.3.2/meow_1.3.2_arm.fpk",
               "sha256": "e68f5c90fb8d480fa2a3142564208fb694ecf6de99a54da7939d6e7f10d8e423",
               "size": 43763830
+            }
+          }
+        },
+        "1.3.3": {
+          "changelog": "1. 换集、换线路后自动接着播，不再停在第一帧等你按播放\n2. 跳过片头、片尾后画面继续播放，不再卡进暂停状态\n3. 多集共用同一个播放地址的源，换集后也会重新起播\n4. 弹幕设置里能看到本次弹幕的来源和抓取参数，对不齐时好定位",
+          "updated_at": "2026-11-29T12:20:17Z",
+          "os_min_version": "1.2.0",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.3.3/meow_1.3.3_x86.fpk",
+              "sha256": "8a1b9378bef33903c43927fcfef25aac6d20b125eb0f0283b8bd0e850e3f72c5",
+              "size": 45423246
+            },
+            "arm": {
+              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.3.3/meow_1.3.3_arm.fpk",
+              "sha256": "75b474282ae1f32d746a6466ec4046efd14cd742dbeb8056eb29853297449ac4",
+              "size": 43762412
             }
           }
         }
