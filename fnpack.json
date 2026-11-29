@@ -93,23 +93,6 @@
       "is_docker": false,
       "service_port": "30010",
       "releases": {
-        "1.2.26": {
-          "changelog": "1. NAS 等低性能设备上 .js 源首次搜索超时的问题已修复\n2. 运行时探活通过时自动解除熔断，脚本源不再整批失效",
-          "updated_at": "2026-11-27T02:58:11Z",
-          "os_min_version": "1.2.0",
-          "packages": {
-            "x86": {
-              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.2.26/meow_1.2.26_x86.fpk",
-              "sha256": "a04fdc91197bd9358b0d94ca63b91d524f322b35ec0279226c5326d08cfb614c",
-              "size": 45391945
-            },
-            "arm": {
-              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.2.26/meow_1.2.26_arm.fpk",
-              "sha256": "e78ee2c9bd859d789edb572ff1e95054f1e7f943152ba1c7a76205328642146e",
-              "size": 43731723
-            }
-          }
-        },
         "1.2.27": {
           "changelog": "1. JS 运行时按 CPU 核数分配工作线程，低配 NAS 不再因内存吃满而超时\n2. Python 运行时不再在探测期间卡住其它请求，两类源可同时正常搜索\n3. 弱设备上运行时探活的判定放宽，脚本源不再被整批跳过",
           "updated_at": "2026-11-27T03:34:00Z",
@@ -175,6 +158,23 @@
               "download_url": "https://github.com/upchr/meow/releases/download/release-v1.3.1/meow_1.3.1_arm.fpk",
               "sha256": "4b9816e8f2bbecf65aa3ab396928feb00ee8d751fbf9ae8fff32905b11ac21f7",
               "size": 43762163
+            }
+          }
+        },
+        "1.3.2": {
+          "changelog": "1. 片头跳过不再跳过头（标记 2:03 偶发跳到 4:06 的双倍问题已修复）\n2. TV 弹幕搜索的剧名框能正常聚焦输入，设置/日志/片库等其余输入框一并补齐\n3. 综艺一期拆上下两集时下期弹幕不再丢失，搜索与自动抓取都能命中\n4. 下拉框打开时焦点直接落在当前选中项（站点/倍速/筛选等），不用再翻着找",
+          "updated_at": "2026-11-29T09:50:27Z",
+          "os_min_version": "1.2.0",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.3.2/meow_1.3.2_x86.fpk",
+              "sha256": "d0e745222ebce307fbaa855ba2cfa0f7dd6f2f5114dffca7165facf58c5d2768",
+              "size": 45417335
+            },
+            "arm": {
+              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.3.2/meow_1.3.2_arm.fpk",
+              "sha256": "e68f5c90fb8d480fa2a3142564208fb694ecf6de99a54da7939d6e7f10d8e423",
+              "size": 43763830
             }
           }
         }
