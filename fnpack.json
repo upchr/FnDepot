@@ -93,23 +93,6 @@
       "is_docker": false,
       "service_port": "30010",
       "releases": {
-        "1.3.1": {
-          "changelog": "1. 直播：点画面呼出控制栏不再暂停或弹分类面板，底栏「频道」键可开分类台列表，点正在播的台不重播\n2. 直播：竖滑调音量/亮度不再时灵时不灵\n3. 设置：导入历史可回填之前用过的配置地址，换源之后旧的多仓列表不再显示\n4. 日志：模块下拉可用遥控器操作，播放信息里非致命错误不再显示成红错\n5. 老 Android（9）修复：safeDns 不再打挂整机 HTTPS，加密线路播放不再被 403 拦\n6. TV：坏 jar 不再卡死网关启动，更新进度数字不再重复百分号",
-          "updated_at": "2026-11-28T03:26:06Z",
-          "os_min_version": "1.2.0",
-          "packages": {
-            "x86": {
-              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.3.1/meow_1.3.1_x86.fpk",
-              "sha256": "3c7786f9518ea4ae4757d7cd4fa56328bbdf6a348a262518908e88882a499061",
-              "size": 45423653
-            },
-            "arm": {
-              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.3.1/meow_1.3.1_arm.fpk",
-              "sha256": "4b9816e8f2bbecf65aa3ab396928feb00ee8d751fbf9ae8fff32905b11ac21f7",
-              "size": 43762163
-            }
-          }
-        },
         "1.3.2": {
           "changelog": "1. 片头跳过不再跳过头（标记 2:03 偶发跳到 4:06 的双倍问题已修复）\n2. TV 弹幕搜索的剧名框能正常聚焦输入，设置/日志/片库等其余输入框一并补齐\n3. 综艺一期拆上下两集时下期弹幕不再丢失，搜索与自动抓取都能命中\n4. 下拉框打开时焦点直接落在当前选中项（站点/倍速/筛选等），不用再翻着找",
           "updated_at": "2026-11-29T09:50:27Z",
@@ -175,6 +158,23 @@
               "download_url": "https://github.com/upchr/meow/releases/download/release-v1.3.5/meow_1.3.5_arm.fpk",
               "sha256": "34ef3ab44bd342ce9460eaac39c5f07312f7619e7f33d5b36a1939d73f6b2a89",
               "size": 43813448
+            }
+          }
+        },
+        "1.3.6": {
+          "changelog": "1. 直播页音量条移到右侧，左上返回随控制栏同步显隐\n2. 详情页展开简介时背景填色跟着铺满，不再截断\n3. 「更多」里的画面模式改为点开再选，不再常驻铺满面板\n4. 画面模式五档：自适应、填充、拉伸、拉高、拉宽，拉高拉宽居中留边\n5. iOS 退到后台再回来，内嵌源运行时自动恢复，无需重开 App",
+          "updated_at": "2026-11-30T09:06:23Z",
+          "os_min_version": "1.2.0",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.3.6/meow_1.3.6_x86.fpk",
+              "sha256": "17913fb6940da46f5200a5a5608005c5b6bc99309548e823a92277c0b8453d04",
+              "size": 45472487
+            },
+            "arm": {
+              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.3.6/meow_1.3.6_arm.fpk",
+              "sha256": "aab2b3281527a340f5b7abf1f1987212ec45e4e4eb6d56eb69712370f9622cb2",
+              "size": 43813740
             }
           }
         }
