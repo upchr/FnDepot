@@ -4,7 +4,7 @@
 应用中心通过它读取应用列表、版本与安装包地址。
 
 - 源地址（应用中心添加第三方源时填写）：`https://github.com/upchr/FnDepot`
-- Gitee 镜像（历史，停在 1.2.27，不再更新）：`https://gitee.com/upchr/FnDepot`
+- Gitee 镜像（自动同步自 GitHub，国内访问更快）：`https://gitee.com/upchr/FnDepot`
 
 ---
 
