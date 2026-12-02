@@ -93,23 +93,6 @@
       "is_docker": false,
       "service_port": "30010",
       "releases": {
-        "1.3.5": {
-          "changelog": "1. 竖屏「我的」改为历史、收藏、片库三页签，左右滑动即可切换\n2. 手机底栏第四项恢复「设置」，片库收进「我的」，入口不再重复\n3. 竖屏搜索一源一卡并可看线路数，详情无源时直接列出其他可播源\n4. 历史与收藏可按源筛选，源已移除的标记虚线，不会整页空白\n5. 设置页可搜索设置项，输入缓存、弹幕等直接跳到对应位置\n6. 新增诊断中心与全链路追踪，断连提示统一且能自动恢复",
-          "updated_at": "2026-11-30T06:10:00Z",
-          "os_min_version": "1.2.0",
-          "packages": {
-            "x86": {
-              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.3.5/meow_1.3.5_x86.fpk",
-              "sha256": "7c4268516c127033a176ae3a072cca7ee35d45defb056af5800baad243057818",
-              "size": 45477904
-            },
-            "arm": {
-              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.3.5/meow_1.3.5_arm.fpk",
-              "sha256": "34ef3ab44bd342ce9460eaac39c5f07312f7619e7f33d5b36a1939d73f6b2a89",
-              "size": 43813448
-            }
-          }
-        },
         "1.3.6": {
           "changelog": "1. 直播页音量条移到右侧，左上返回随控制栏同步显隐\n2. 详情页展开简介时背景填色跟着铺满，不再截断\n3. 「更多」里的画面模式改为点开再选，不再常驻铺满面板\n4. 画面模式五档：自适应、填充、拉伸、拉高、拉宽，拉高拉宽居中留边\n5. iOS 退到后台再回来，内嵌源运行时自动恢复，无需重开 App",
           "updated_at": "2026-11-30T09:06:23Z",
@@ -175,6 +158,23 @@
               "download_url": "https://github.com/upchr/meow/releases/download/release-v1.3.10/MeowTV_01_fnos_arm_1.3.10.fpk",
               "sha256": "3a38ec61d06a995ed977aaaaf7e2b11c1e126b29c99f7e085a858dba9220d483",
               "size": 43897550
+            }
+          }
+        },
+        "1.3.11": {
+          "changelog": "1. 修复 macOS 导入源包后站点全空的问题（缺 dex 转换与加密源组件）\n2. 导入源包时若源 jar 下载失败，设置页会提示原因并继续使用旧 jar\n3. 修复 TV 扫描局域网后端偶发失败的问题\n4. 发版构建更稳，macOS 构建不再因排队被取消",
+          "updated_at": "2026-12-02T04:49:45Z",
+          "os_min_version": "1.2.0",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.3.11/MeowTV_01_fnos_x86_1.3.11.fpk",
+              "sha256": "2ec2282b5bb14d8335857c9b62a0fc3e75c0bf9df7ca55657f45d5a4b5e88a18",
+              "size": 45565686
+            },
+            "arm": {
+              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.3.11/MeowTV_01_fnos_arm_1.3.11.fpk",
+              "sha256": "603aaa3d1b5078b5bd8284bfbdcadbc28ab83f68c60667c38e605b741d417bfc",
+              "size": 43896762
             }
           }
         }
