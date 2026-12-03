@@ -93,23 +93,6 @@
       "is_docker": false,
       "service_port": "30010",
       "releases": {
-        "1.3.11": {
-          "changelog": "1. 修复 macOS 导入源包后站点全空的问题（缺 dex 转换与加密源组件）\n2. 导入源包时若源 jar 下载失败，设置页会提示原因并继续使用旧 jar\n3. 修复 TV 扫描局域网后端偶发失败的问题\n4. 发版构建更稳，macOS 构建不再因排队被取消",
-          "updated_at": "2026-12-02T04:49:45Z",
-          "os_min_version": "1.2.0",
-          "packages": {
-            "x86": {
-              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.3.11/MeowTV_01_fnos_x86_1.3.11.fpk",
-              "sha256": "2ec2282b5bb14d8335857c9b62a0fc3e75c0bf9df7ca55657f45d5a4b5e88a18",
-              "size": 45565686
-            },
-            "arm": {
-              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.3.11/MeowTV_01_fnos_arm_1.3.11.fpk",
-              "sha256": "603aaa3d1b5078b5bd8284bfbdcadbc28ab83f68c60667c38e605b741d417bfc",
-              "size": 43896762
-            }
-          }
-        },
         "1.3.12": {
           "changelog": "1. 界面质感升级：顶栏与分类条融合成整块玻璃面板，弹层带淡入入场，对齐苹果应用观感\n2. 详情页背景氛围升级：海报模糊铺顶、底部渐隐，横竖屏观感一致\n3. 片库详情对齐点播详情：新增氛围背景，选集改内部滚动，页面不再被整季撑长\n4. 片库竖屏右滑改逐级返回，不再一步退出片库\n5. 交互手感：搜索框改填充式、底部菜单可下滑关闭、开关页签换弹簧动画\n6. 修复 macOS 窗口圆角与转码时 ffmpeg 插件目录查找失败的问题",
           "updated_at": "2026-12-02T07:28:50Z",
@@ -175,6 +158,23 @@
               "download_url": "https://github.com/upchr/meow/releases/download/release-v1.3.17/MeowTV_01_fnos_arm_1.3.17.fpk",
               "sha256": "b1351ad88a7db35af92965729fb1b8f6d62bbb2087d91079008feb0a491530e7",
               "size": 43903316
+            }
+          }
+        },
+        "1.4.0": {
+          "changelog": "1. 飞牛fpk签名强制换包名（自动迁移旧版数据，装完可卸旧版，注意勿清数据！）\n2. 新增源生命周期管理：手动刷新、检查更新与定时刷新，源有新版本不用重导配置。\n3. 新增出站体检：检测各源端口可达性并给出可行动提示，列表只报不可达项。\n4. 直播支持 http-flv 格式播放。\n5. 修复 TV 端播放预检失败、python 源状态误报与移动端底栏空位遮挡。\n6. Windows 便携版资产更名 portable，下载页增加「只装一个」对照表防呆。",
+          "updated_at": "2026-12-03T10:31:44Z",
+          "os_min_version": "1.2.0",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.4.0/MeowTV_01_fnos_x86_1.4.0.fpk",
+              "sha256": "21978495b363c6fb2ee0747c0a1bae05bf5b709813caa4ac0e258d9de5147841",
+              "size": 45670029
+            },
+            "arm": {
+              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.4.0/MeowTV_01_fnos_arm_1.4.0.fpk",
+              "sha256": "6536967917192bd7379cfb47a204acd81cc1e5a730936ceea2b13051b7a25ad5",
+              "size": 44004748
             }
           }
         }
