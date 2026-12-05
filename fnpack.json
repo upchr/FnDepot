@@ -93,23 +93,6 @@
       "is_docker": false,
       "service_port": "30010",
       "releases": {
-        "1.3.16": {
-          "changelog": "1. 修复 TV 上 Node 运行时插件装了卸不掉的问题\n2. 修复手机竖屏片库页手势返回一次退回主页的问题（现在逐级回退）",
-          "updated_at": "2026-12-02T14:39:44Z",
-          "os_min_version": "1.2.0",
-          "packages": {
-            "x86": {
-              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.3.16/MeowTV_01_fnos_x86_1.3.16.fpk",
-              "sha256": "7dc473cc8920c7030cddb7475c6f2f7d02236f94b27f1a4a7a4c76a78024e11c",
-              "size": 45575347
-            },
-            "arm": {
-              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.3.16/MeowTV_01_fnos_arm_1.3.16.fpk",
-              "sha256": "fd24a95233c3f848178fa1f8d63cf12e1962438a58cffcf22783c7f1c95a0757",
-              "size": 43906815
-            }
-          }
-        },
         "1.3.17": {
           "changelog": "1. 修复 TV 上 Node 运行时插件装了卸不掉的问题\n2. 修复手机竖屏片库页手势返回一次退回主页的问题（现在逐级回退）\n3. 修复 TV 上 Python 运行时插件点开白屏、应用内无法卸载的问题",
           "updated_at": "2026-12-02T15:28:29Z",
@@ -175,6 +158,23 @@
               "download_url": "https://github.com/upchr/meow/releases/download/release-v1.5.1/MeowTV_01_fnos_arm_1.5.1.fpk",
               "sha256": "b1eaf7504d479107c389230dc4c0fbb429e7a547014ba8da07821722ba2a9f3b",
               "size": 44020815
+            }
+          }
+        },
+        "1.5.2": {
+          "changelog": "1. TV 左右键长按改为进度预览、松手跳转；慢源自动加缓冲降清晰度、恢复自动切回。\n2. 播放失败页按真实原因列线路可一键切换；信息面板补齐排查字段。\n3. 直播页视觉对齐点播；新增缓冲策略、慢时降清晰度与右上角时间设置。\n4. 飞牛 fpk 应用内更新修复；弹幕默认稀疏 65%、面板打开照常显示。\n5. 弹幕搜索按返回先回到搜索按钮，再按一次才关闭；详情长集名横屏至少两列。\n6. 源导入重做：免选 jar、预览降噪、源配置历史回退、出站体检直达、手机页切仓查更新。",
+          "updated_at": "2026-12-05T03:42:55Z",
+          "os_min_version": "1.2.0",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.5.2/MeowTV_01_fnos_x86_1.5.2.fpk",
+              "sha256": "7a65406bd9a9b3213ff931a9ff4ab1409f1fd0cd4def9fe6843946487e130f15",
+              "size": 45680882
+            },
+            "arm": {
+              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.5.2/MeowTV_01_fnos_arm_1.5.2.fpk",
+              "sha256": "f2ad52a31acac9d29174e529b41e8b247e897b9ce1e42caabf9d9cd0a0a86818",
+              "size": 44017222
             }
           }
         }
