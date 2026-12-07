@@ -93,23 +93,6 @@
       "is_docker": false,
       "service_port": "30010",
       "releases": {
-        "1.5.0": {
-          "changelog": "1. TV 遥控器左右键长按改为进度预览、松手才跳转，倍速长按保留。\n2. 慢源自适应缓冲：卡顿先自动加缓冲、降清晰度，不再动辄换线路。\n3. 播放失败页改为真实原因加线路清单，可直接一键切换到可用线路。\n4. 播放信息面板补帧率、分片耗时、请求成败等排查字段，两列不溢出。\n5. 直播页视觉对齐点播：底部遮罩、台名区、换台体验全面一致。\n6. 新增缓冲策略设置项；播放器右上角信息支持暂停时显示本机时间。",
-          "updated_at": "2026-12-04T14:35:17Z",
-          "os_min_version": "1.2.0",
-          "packages": {
-            "x86": {
-              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.5.0/MeowTV_01_fnos_x86_1.5.0.fpk",
-              "sha256": "caead2577a8028389310b1155b4b9d4473070fd51a66eb730b128689b9706e0c",
-              "size": 45682834
-            },
-            "arm": {
-              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.5.0/MeowTV_01_fnos_arm_1.5.0.fpk",
-              "sha256": "e524ab50b4c0bc2195d2c168cdc9f4fd132eeb193919b31ccd13086a42bcbb7c",
-              "size": 44018899
-            }
-          }
-        },
         "1.5.1": {
           "changelog": "1. TV 遥控器左右键长按改为进度预览、松手才跳转，倍速长按保留。\n2. 慢源卡顿先自动加缓冲、临时降清晰度，不再动辄换线；恢复后自动切回。\n3. 播放失败页按真实原因列出线路，可一键切换；信息面板补齐排查字段。\n4. 直播页视觉对齐点播；新增缓冲策略、慢时降清晰度与右上角时间设置。\n5. 飞牛 fpk 应用内更新修复（安装名 meowtv）；弹幕默认稀疏 65%、面板打开照常显示。\n6. 源导入重做：免选 jar、预览降噪、源配置历史回退、出站体检直达、手机页切仓查更新。",
           "updated_at": "2026-12-05T03:08:23Z",
@@ -175,6 +158,23 @@
               "download_url": "https://github.com/upchr/meow/releases/download/release-v1.5.4/MeowTV_01_fnos_arm_1.5.4.fpk",
               "sha256": "9a792f1079bb7348646340dfdbde794e6a7f6f976328f688381a9fa353823ca4",
               "size": 44033009
+            }
+          }
+        },
+        "1.5.5": {
+          "changelog": "1. 修复返回首页偶发闪屏：内容加载后不再突然跳到上次位置。\n2. 有可撤回的上一次配置时显示「可撤回」胶囊，点一下直达撤回页。\n3. 源配置历史支持单条删除，只删记录，不影响当前配置。\n4. 源读取统一：一个「读取」自动识别单仓/多仓，多仓自动列仓并探测。\n5. 肥猫新版多仓可用：带中文路径的配置地址（如 /多仓）不再连接失败。\n6. 自建源服务按访问地址自动适配，新增 /vod、/live 短路径。",
+          "updated_at": "2026-12-07T08:06:13Z",
+          "os_min_version": "1.2.0",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.5.5/MeowTV_01_fnos_x86_1.5.5.fpk",
+              "sha256": "ec7cafe321649ff7237ec8d3aefd4eb3bfe9df381a7991fefeba4bd3c0ce5c80",
+              "size": 45695801
+            },
+            "arm": {
+              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.5.5/MeowTV_01_fnos_arm_1.5.5.fpk",
+              "sha256": "ac4ca2411d627485c3a9d794541261f49248bac5e2928c5a05bbe71640f52f1d",
+              "size": 44033589
             }
           }
         }
