@@ -93,23 +93,6 @@
       "is_docker": false,
       "service_port": "30010",
       "releases": {
-        "1.5.1": {
-          "changelog": "1. TV 遥控器左右键长按改为进度预览、松手才跳转，倍速长按保留。\n2. 慢源卡顿先自动加缓冲、临时降清晰度，不再动辄换线；恢复后自动切回。\n3. 播放失败页按真实原因列出线路，可一键切换；信息面板补齐排查字段。\n4. 直播页视觉对齐点播；新增缓冲策略、慢时降清晰度与右上角时间设置。\n5. 飞牛 fpk 应用内更新修复（安装名 meowtv）；弹幕默认稀疏 65%、面板打开照常显示。\n6. 源导入重做：免选 jar、预览降噪、源配置历史回退、出站体检直达、手机页切仓查更新。",
-          "updated_at": "2026-12-05T03:08:23Z",
-          "os_min_version": "1.2.0",
-          "packages": {
-            "x86": {
-              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.5.1/MeowTV_01_fnos_x86_1.5.1.fpk",
-              "sha256": "4684c40893a4eb3c8b39ca62f600f03c8dc76e211efd5ad49ebe6dfce73b25c5",
-              "size": 45684974
-            },
-            "arm": {
-              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.5.1/MeowTV_01_fnos_arm_1.5.1.fpk",
-              "sha256": "b1eaf7504d479107c389230dc4c0fbb429e7a547014ba8da07821722ba2a9f3b",
-              "size": 44020815
-            }
-          }
-        },
         "1.5.2": {
           "changelog": "1. TV 左右键长按改为进度预览、松手跳转；慢源自动加缓冲降清晰度、恢复自动切回。\n2. 播放失败页按真实原因列线路可一键切换；信息面板补齐排查字段。\n3. 直播页视觉对齐点播；新增缓冲策略、慢时降清晰度与右上角时间设置。\n4. 飞牛 fpk 应用内更新修复；弹幕默认稀疏 65%、面板打开照常显示。\n5. 弹幕搜索按返回先回到搜索按钮，再按一次才关闭；详情长集名横屏至少两列。\n6. 源导入重做：免选 jar、预览降噪、源配置历史回退、出站体检直达、手机页切仓查更新。",
           "updated_at": "2026-12-05T03:42:55Z",
@@ -175,6 +158,23 @@
               "download_url": "https://github.com/upchr/meow/releases/download/release-v1.5.5/MeowTV_01_fnos_arm_1.5.5.fpk",
               "sha256": "ac4ca2411d627485c3a9d794541261f49248bac5e2928c5a05bbe71640f52f1d",
               "size": 44033589
+            }
+          }
+        },
+        "1.5.6": {
+          "changelog": "1. 新增 Park 源引擎：Hentai-Park 格式源（18no 成人仓）在 PC / TV / iOS 都能搜能播。\n2. 源导入镜像升级：一个地址给点播 + 直播，新增 18no 仓与直播台清单页面。\n3. 支持多源包追加：一次导入多个源包，站点分表路由，可单独卸载某个包。\n4. 系统音量键直接调播放器音量：TV / iOS 侧键与滑块同步，静音恢复不再跳满。\n5. 新增品牌开屏与启动遮罩：显示猫窝背景与白猫图标，加载反馈统一。\n6. 播放信息面板加高并避开安全区；iOS 回前台后端重启有友好提示。",
+          "updated_at": "2026-12-08T10:50:38Z",
+          "os_min_version": "1.2.0",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.5.6/MeowTV_01_fnos_x86_1.5.6.fpk",
+              "sha256": "0807dda6e99c223047b65f9cfb0ab10ff9a45458b707122ac9c8126f9198cf45",
+              "size": 46300394
+            },
+            "arm": {
+              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.5.6/MeowTV_01_fnos_arm_1.5.6.fpk",
+              "sha256": "9297431565f55f54603aae720e91a5a60191b7ae0a2f9bd97e1260e468228671",
+              "size": 44643628
             }
           }
         }
