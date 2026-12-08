@@ -62,7 +62,7 @@
         }
       }
     },
-    "meow": {
+    "meowtv": {
       "display_name": "猫窝 Meow",
       "desc": "跨端影视客户端：手机、电脑、电视、NAS 同源同进度，支持弹幕、直播与片库。<br>• 一套配置四端通用，进度跨端同步<br>• 支持 WebDAV / SMB / 本地片库与海报刮削，播不动的按需转码<br>• 弹幕多源聚合，直播支持 IPTV 与站点<br>• iOS：iPhone 端内完整 JVM，全本地出源（IPA 需自签侧载）<br>• 不内置影片或源，装后在「设置 → 搜索与源」导入<br><a target='_blank' rel='noopener' href='https://upchr.github.io/meow/'>使用说明</a> · <a target='_blank' rel='noopener' href='https://github.com/upchr/meow'>项目主页</a>",
       "platform": [
@@ -74,14 +74,14 @@
         "AI赋能",
         "生活服务"
       ],
-      "icon_url": "./meow/ICON.PNG",
-      "readme_url": "./meow/README.md",
+      "icon_url": "./meowtv/ICON.PNG",
+      "readme_url": "./meowtv/README.md",
       "preview_urls": [
-        "./meow/Preview/1.png",
-        "./meow/Preview/2.png",
-        "./meow/Preview/3.png",
-        "./meow/Preview/4.png",
-        "./meow/Preview/5.png"
+        "./meowtv/Preview/1.png",
+        "./meowtv/Preview/2.png",
+        "./meowtv/Preview/3.png",
+        "./meowtv/Preview/4.png",
+        "./meowtv/Preview/5.png"
       ],
       "bug_report_url": "https://github.com/upchr/meow/issues",
       "maintainer": "CHRPLUS",

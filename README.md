@@ -20,21 +20,28 @@ FnDepot/
 │   ├── Preview/1.png … 9.png
 │   ├── toolsplus_3.6.6.fpk         # 每个版本一个文件，按版本命名
 │   └── toolsplus_3.6.7.fpk
-└── meow/
+└── meowtv/                         # 目录名 = 索引键 = 应用中心 appName
     ├── ICON.PNG
     ├── README.md
     ├── Preview/1.png … 5.png
     └── (无 .fpk)                   # 包体不在本仓库，索引里挂主仓 Release 直链
 ```
 
-约定：索引里 `apps` 的 key 必须与目录名一致（`toolsplus` ↔ `toolsplus/`，`meow` ↔ `meow/`）。
-**meow 只保留最近 5 个版本**（发版时由 CI 自动精简，`fpk.yml` 的 `keep` 输入），
+约定：索引里 `apps` 的 key 必须与目录名一致（`toolsplus` ↔ `toolsplus/`，`meowtv` ↔ `meowtv/`）。
+**`meowtv` 是飞牛应用中心里的实际安装名**（1.4.0 起 fpk manifest 的 `appname` 已改为 `meowtv`）；
+FnDepot 按「索引键 == 应用中心 appName」判断已安装/可更新，**不要再改回 `meow`**——改回去商店
+会把已安装的 `meowtv` 当成未安装，显示「安装」并走 install 接口，被应用中心以
+`10236 应用已安装` 拒绝。
+**meowtv 只保留最近 5 个版本**（发版时由 CI 自动精简，`fpk.yml` 的 `keep` 输入），
 `toolsplus` 不受此限。
 
-> **meow 包体不在本仓库**：`fnpack.json` 里 `apps.meow` 的 `download_url` 是
-> `https://github.com/upchr/meow/releases/download/release-v<版本>/meow_<版本>_<架构>.fpk`
+> **meowtv 包体不在本仓库**：`fnpack.json` 里 `apps.meowtv` 的 `download_url` 是
+> `https://github.com/upchr/meow/releases/download/release-v<版本>/MeowTV_01_fnos_<架构>_<版本>.fpk`
 > 绝对直链（V2 协议允许绝对 URL，见官方 FnDepot 说明）。
 > 本仓库只存索引与图标，不再随版本膨胀。`toolsplus` 包体仍在本仓库（体积极小）。
+>
+> ★ 主仓 `fpk-updates` 分支的 `fpk.json` 仍用 `apps.meow`：那是**旧客户端的协议键**
+> （壳内 `FPK_APP_NAME='meow'`），与 FnDepot 的索引键是两回事，不要跟着改。
 
 ---
 
@@ -109,7 +116,7 @@ FnDepot/
 | `service_port` | 应用对外端口（字符串） |
 | `releases` | 版本表，key 为**裸版本号**（如 `3.6.7`，不带 `v` 前缀）；客户端按版本号数值取最大者为最新 |
 
-★ `meow/ICON.PNG` 是**动画 WebP**：文件名还是 `.PNG`，内容是 35 帧扫光动图
+★ `meowtv/ICON.PNG` 是**动画 WebP**：文件名还是 `.PNG`，内容是 35 帧扫光动图
 （1s 停顿 + 33×20ms 斜扫 + 5s 停顿，无限循环，512×512）。浏览器按字节嗅探格式，
 后缀和 `Content-Type` 都不影响播放，所以应用中心里它是会动的。**别"顺手"把它转成
 静态 PNG**——一转扫光就没了。生成器在 meow 仓库 `client/apps/fnos/tools/gen-icon-anim.py`
@@ -148,8 +155,8 @@ FnDepot/
 ## 二、新增一个版本
 
 1. **构建**：产出安装包，文件名带版本号，例如 `toolsplus_3.6.8.fpk`（下划线分隔，与目录内既有命名一致）。
-2. **入库**：`toolsplus` 放进对应应用目录，**不要覆盖上一版文件**；`meow` 由 CI 自动写入 Release 直链，**包体不再进本仓库**。
-   meow 的旧版本由 CI 的 `keep=5` 自动清理（连同索引条目），**不要手工删条目**：文件和条目必须在同一个提交里消失。
+2. **入库**：`toolsplus` 放进对应应用目录，**不要覆盖上一版文件**；`meowtv` 由 CI 自动写入 Release 直链，**包体不再进本仓库**。
+   meowtv 的旧版本由 CI 的 `keep=5` 自动清理（连同索引条目），**不要手工删条目**：文件和条目必须在同一个提交里消失。
 3. **记录**：在 `fnpack.json` 追加 `apps.<app>.releases["<版本>"]`，`changelog` / `updated_at` / `packages` 全部填写，
    `sha256` 与 `size` 用刚构建出的文件实测值，不能用旧值。
 4. **提交**：一应用一版一提交，提交信息形如 `chore(toolsplus): release v3.6.8`。
@@ -175,12 +182,12 @@ FnDepot/
 | 应用 | 显示名 | 架构 | 包 |
 |---|---|---|---|
 | `toolsplus` | ToolsPlus | all（docker） | `toolsplus/toolsplus_3.6.6.fpk`、`toolsplus_3.6.7.fpk` |
-| `meow` | 猫窝 Meow | x86 / arm（非 docker，`service_port` 30010） | `meow/meow_<版本>_<架构>.fpk`，每版两包，索引里保留最近 5 个版本 |
+| `meowtv` | 猫窝 Meow | x86 / arm（非 docker，`service_port` 30010） | 主仓 Release 的 `MeowTV_01_fnos_<架构>_<版本>.fpk`，每版两包，索引里保留最近 5 个版本 |
 
 各应用的功能、依赖与端口说明见各自目录下的 `README.md`：
 
 - [toolsplus/README.md](./toolsplus/README.md)
-- [meow/README.md](./meow/README.md)
+- [meowtv/README.md](./meowtv/README.md)
 - ToolsPlus 源码：[upchr/mytool](https://github.com/upchr/mytool) · 体验：[upchr.github.io/mytool](https://upchr.github.io/mytool/)
 - 猫窝 Meow 源码：[upchr/meow](https://github.com/upchr/meow) · 文档：[upchr.github.io/meow](https://upchr.github.io/meow/)
 
