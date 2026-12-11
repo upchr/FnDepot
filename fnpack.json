@@ -93,23 +93,6 @@
       "is_docker": false,
       "service_port": "30010",
       "releases": {
-        "1.5.3": {
-          "changelog": "1. 投影仪低内核保留透明：播放浮层、菜单、弹层只丢模糊，不再刷成实色。\n2. TV 长按左右键提速到 15/45/90 秒每秒，单击仍是 10 秒。\n3. 修复 TV 返回键：弹幕搜索弹框先回搜索钮再关，详情/播放页不再多按返回。\n4. 详情页「其他源」边搜边补，窗口 20 秒，不再只显示第一个。\n5. 右上角时间改 24 小时制带秒；顶栏出现时自动隐藏；片库空态文案简化。\n6. 老设备弹幕默认一次性迁到稀疏 65%，用户手动改过则保持原设置。",
-          "updated_at": "2026-12-06T03:40:41Z",
-          "os_min_version": "1.2.0",
-          "packages": {
-            "x86": {
-              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.5.3/MeowTV_01_fnos_x86_1.5.3.fpk",
-              "sha256": "34ca834ba7fd9b7b524cb72f00882946f818e4e672aea792d3b5b46ea87afde9",
-              "size": 45680439
-            },
-            "arm": {
-              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.5.3/MeowTV_01_fnos_arm_1.5.3.fpk",
-              "sha256": "2ef77b0f5f9949a30c392ad8b1bb41f8e34adb62e606a5c6daab3bc68fc58ed3",
-              "size": 44020773
-            }
-          }
-        },
         "1.5.4": {
           "changelog": "1. 修复 PC / Web / 飞牛上「保存并重连」点了没反应。\n2. 局域网扫描更快更准，扫不到或偶尔漏掉后端的问题修复。\n3. 加密源包在 PC 端可直接解密加载，导入后站点能搜能播。\n4. 多仓列表改说人话：能用几站、切过去会不会换源包，一眼看清。\n5. 单仓地址探测不再覆盖多仓列表；读取与导入结果紧贴预览卡显示。\n6. 修复 iPhone / iPad 上下拖拽时的黑块与顶栏被拽走。",
           "updated_at": "2026-12-07T05:17:36Z",
@@ -175,6 +158,23 @@
               "download_url": "https://github.com/upchr/meow/releases/download/release-v1.5.7/MeowTV_01_fnos_arm_1.5.7.fpk",
               "sha256": "0f9e9f4b4a3f0973f7f2cf3eab8b57dc2816a6cbf9ddea800131b43b084ce6af",
               "size": 44639161
+            }
+          }
+        },
+        "1.5.8": {
+          "changelog": "1. 新增 vbox/Fongmi 短名格式 JS 源兼容，导入后能搜能播。\n2. 应用内新增帮助与使用指南，AI 面板可直接查「怎么用」。\n3. 竖屏首页支持左右滑动切换分类，顶栏搜索框移到右侧。\n4. 片库 SMB 支持两级目录浏览，方括号与四位集号能识别。\n5. 片库与背景图新增删除入口，按钮位置不再挡住操作。\n6. 弹幕时钟改用墙钟，长时间播放弹幕不再偏晚。\n7. iOS 原生播放器适配安全区，弹幕不再压到刘海与圆角。\n8. 原生播放器底栏新增回播放页按钮，电视端删除按钮加大。\n9. 竖屏多仓与统计弹框贴合按钮，直播返回键不再与底栏重叠。",
+          "updated_at": "2026-12-11T02:18:15Z",
+          "os_min_version": "1.2.0",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.5.8/MeowTV_01_fnos_x86_1.5.8.fpk",
+              "sha256": "7b80ae717cc73c675fd7bef824f16598ec1d3648062c255dd967d1cd0fb637e1",
+              "size": 47069337
+            },
+            "arm": {
+              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.5.8/MeowTV_01_fnos_arm_1.5.8.fpk",
+              "sha256": "399829eb9b468efd78aa473a7fbee4391e2d94bb68ce77df774f63bf8adec266",
+              "size": 45407240
             }
           }
         }
