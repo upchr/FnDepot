@@ -93,23 +93,6 @@
       "is_docker": false,
       "service_port": "30010",
       "releases": {
-        "1.5.4": {
-          "changelog": "1. 修复 PC / Web / 飞牛上「保存并重连」点了没反应。\n2. 局域网扫描更快更准，扫不到或偶尔漏掉后端的问题修复。\n3. 加密源包在 PC 端可直接解密加载，导入后站点能搜能播。\n4. 多仓列表改说人话：能用几站、切过去会不会换源包，一眼看清。\n5. 单仓地址探测不再覆盖多仓列表；读取与导入结果紧贴预览卡显示。\n6. 修复 iPhone / iPad 上下拖拽时的黑块与顶栏被拽走。",
-          "updated_at": "2026-12-07T05:17:36Z",
-          "os_min_version": "1.2.0",
-          "packages": {
-            "x86": {
-              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.5.4/MeowTV_01_fnos_x86_1.5.4.fpk",
-              "sha256": "b29b79eb2bdbc2a5013dbb65d45a15c5f17ce5032abac3aba23c29627ca61f8d",
-              "size": 45695336
-            },
-            "arm": {
-              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.5.4/MeowTV_01_fnos_arm_1.5.4.fpk",
-              "sha256": "9a792f1079bb7348646340dfdbde794e6a7f6f976328f688381a9fa353823ca4",
-              "size": 44033009
-            }
-          }
-        },
         "1.5.5": {
           "changelog": "1. 修复返回首页偶发闪屏：内容加载后不再突然跳到上次位置。\n2. 有可撤回的上一次配置时显示「可撤回」胶囊，点一下直达撤回页。\n3. 源配置历史支持单条删除，只删记录，不影响当前配置。\n4. 源读取统一：一个「读取」自动识别单仓/多仓，多仓自动列仓并探测。\n5. 肥猫新版多仓可用：带中文路径的配置地址（如 /多仓）不再连接失败。\n6. 自建源服务按访问地址自动适配，新增 /vod、/live 短路径。",
           "updated_at": "2026-12-07T08:06:13Z",
@@ -175,6 +158,23 @@
               "download_url": "https://github.com/upchr/meow/releases/download/release-v1.5.8/MeowTV_01_fnos_arm_1.5.8.fpk",
               "sha256": "399829eb9b468efd78aa473a7fbee4391e2d94bb68ce77df774f63bf8adec266",
               "size": 45407240
+            }
+          }
+        },
+        "1.5.9": {
+          "changelog": "1. 新增应用内网络出口：支持 HTTP/SOCKS5 代理与安全 DNS，PC、TV、Docker 都能配置。\n2. TV 原生播放支持走应用内代理中转，受限网络下更容易播放。\n3. TV 统一 Fongmi 兼容层，补齐常用 JS 全局与模块探测，HGhubX 源可直接运行。\n4. TV 新增 Node drpy 执行通道，可按站点选择 .js 引擎运行。\n5. Park 源补齐 http.request 与初始化调用，更多 Park 格式源能搜能播。\n6. 手动搜索弹幕改走独立搜索接口并并发查询多个源，慢源不再拖住结果，空结果只短暂缓存。\n7. 修复 TV 弹幕搜索与跳时间弹框的焦点和返回键问题。\n8. QQ 机器人可识别群友图片提问，支持多群图片群发与定时发送。\n9. 新增多仓聚合导入：肥猫、脚本源、18no、Fndepot、aiwex 五个仓库共 348 站，可先探测再切换。\n10. 多仓地址支持相对路径，插件更新识别更稳。",
+          "updated_at": "2026-12-12T07:09:25Z",
+          "os_min_version": "1.2.0",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.5.9/MeowTV_01_fnos_x86_1.5.9.fpk",
+              "sha256": "39bb68e884da3cda100169d9c35c37b622495a3b2ad672b80f60351e35fe5f04",
+              "size": 47121250
+            },
+            "arm": {
+              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.5.9/MeowTV_01_fnos_arm_1.5.9.fpk",
+              "sha256": "50accbeafcd5efba8440919072286310a8b8d15db2e6370258bc19302d531e2e",
+              "size": 45457702
             }
           }
         }
