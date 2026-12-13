@@ -93,23 +93,6 @@
       "is_docker": false,
       "service_port": "30010",
       "releases": {
-        "1.5.5": {
-          "changelog": "1. 修复返回首页偶发闪屏：内容加载后不再突然跳到上次位置。\n2. 有可撤回的上一次配置时显示「可撤回」胶囊，点一下直达撤回页。\n3. 源配置历史支持单条删除，只删记录，不影响当前配置。\n4. 源读取统一：一个「读取」自动识别单仓/多仓，多仓自动列仓并探测。\n5. 肥猫新版多仓可用：带中文路径的配置地址（如 /多仓）不再连接失败。\n6. 自建源服务按访问地址自动适配，新增 /vod、/live 短路径。",
-          "updated_at": "2026-12-07T08:06:13Z",
-          "os_min_version": "1.2.0",
-          "packages": {
-            "x86": {
-              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.5.5/MeowTV_01_fnos_x86_1.5.5.fpk",
-              "sha256": "ec7cafe321649ff7237ec8d3aefd4eb3bfe9df381a7991fefeba4bd3c0ce5c80",
-              "size": 45695801
-            },
-            "arm": {
-              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.5.5/MeowTV_01_fnos_arm_1.5.5.fpk",
-              "sha256": "ac4ca2411d627485c3a9d794541261f49248bac5e2928c5a05bbe71640f52f1d",
-              "size": 44033589
-            }
-          }
-        },
         "1.5.6": {
           "changelog": "1. 新增 Park 源引擎：Hentai-Park 格式源（18no 成人仓）在 PC / TV / iOS 都能搜能播。\n2. 源导入镜像升级：一个地址给点播 + 直播，新增 18no 仓与直播台清单页面。\n3. 支持多源包追加：一次导入多个源包，站点分表路由，可单独卸载某个包。\n4. 系统音量键直接调播放器音量：TV / iOS 侧键与滑块同步，静音恢复不再跳满。\n5. 新增品牌开屏与启动遮罩：显示猫窝背景与白猫图标，加载反馈统一。\n6. 播放信息面板加高并避开安全区；iOS 回前台后端重启有友好提示。",
           "updated_at": "2026-12-08T10:50:38Z",
@@ -175,6 +158,23 @@
               "download_url": "https://github.com/upchr/meow/releases/download/release-v1.5.9/MeowTV_01_fnos_arm_1.5.9.fpk",
               "sha256": "50accbeafcd5efba8440919072286310a8b8d15db2e6370258bc19302d531e2e",
               "size": 45457702
+            }
+          }
+        },
+        "1.5.11": {
+          "changelog": "1. 投屏到电视后，接收端无源也能播放，保留进度与弹幕。\n2. 接收端可自主切换上一集、下一集或从选集挑选。\n3. 白屏、解码失败或连接断开会明确提示，可重试或退出。\n4. 投屏面板记住上次设备并在列表置顶标注。\n5. TV 弹幕搜索弹框左右键只在分类胶囊内移动。\n6. 补齐加密源 JVM 宿主桩与常用加密兜底，更多 Guard 源可搜可播。",
+          "updated_at": "2026-12-13T07:31:12Z",
+          "os_min_version": "1.2.0",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.5.11/MeowTV_01_fnos_x86_1.5.11.fpk",
+              "sha256": "fd8c1e7d85e1765f1a6daffddfc2f4942c538e24b9fe82616d385ecd0d46c54c",
+              "size": 47145496
+            },
+            "arm": {
+              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.5.11/MeowTV_01_fnos_arm_1.5.11.fpk",
+              "sha256": "753d1fcc378f2308a82354e8082f308a0b95a23575c80b32c8fe610fd950526a",
+              "size": 45490158
             }
           }
         }
