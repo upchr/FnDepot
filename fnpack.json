@@ -93,23 +93,6 @@
       "is_docker": false,
       "service_port": "30010",
       "releases": {
-        "1.5.6": {
-          "changelog": "1. 新增 Park 源引擎：Hentai-Park 格式源（18no 成人仓）在 PC / TV / iOS 都能搜能播。\n2. 源导入镜像升级：一个地址给点播 + 直播，新增 18no 仓与直播台清单页面。\n3. 支持多源包追加：一次导入多个源包，站点分表路由，可单独卸载某个包。\n4. 系统音量键直接调播放器音量：TV / iOS 侧键与滑块同步，静音恢复不再跳满。\n5. 新增品牌开屏与启动遮罩：显示猫窝背景与白猫图标，加载反馈统一。\n6. 播放信息面板加高并避开安全区；iOS 回前台后端重启有友好提示。",
-          "updated_at": "2026-12-08T10:50:38Z",
-          "os_min_version": "1.2.0",
-          "packages": {
-            "x86": {
-              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.5.6/MeowTV_01_fnos_x86_1.5.6.fpk",
-              "sha256": "0807dda6e99c223047b65f9cfb0ab10ff9a45458b707122ac9c8126f9198cf45",
-              "size": 46300394
-            },
-            "arm": {
-              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.5.6/MeowTV_01_fnos_arm_1.5.6.fpk",
-              "sha256": "9297431565f55f54603aae720e91a5a60191b7ae0a2f9bd97e1260e468228671",
-              "size": 44643628
-            }
-          }
-        },
         "1.5.7": {
           "changelog": "1. TV 切集音量不再掉到最小，静音恢复回到原音量。\n2. 片头标记不再覆盖历史续播位置。\n3. 电视端运行时安装/下载更稳：线路记忆、探测超时缩短。\n4. 设置页「读取配置」改后台任务，修复无响应与断连。\n5. 手机跑 TV 壳：直播页补底栏、空态页面可滚动。\n6. PC 插件下载对齐应用更新：真进度、低速自动换线。",
           "updated_at": "2026-12-10T03:26:47Z",
@@ -175,6 +158,23 @@
               "download_url": "https://github.com/upchr/meow/releases/download/release-v1.5.11/MeowTV_01_fnos_arm_1.5.11.fpk",
               "sha256": "753d1fcc378f2308a82354e8082f308a0b95a23575c80b32c8fe610fd950526a",
               "size": 45490158
+            }
+          }
+        },
+        "1.5.12": {
+          "changelog": "1. iOS 端新增支持加密源包解密。\n2. 反复失败的源自动跳过并记录。\n3. 网络层、代理层体验优化：代理与安全 DNS 在四端统一配置，开启代理时播放会一并中转。\n4. 设置页新增诊断中心，支持一键排障。\n5. 运行日志复制与导出功能完善，TV 可扫码把日志推到手机上下载。\n6. 各端对齐 TV 网盘夸克扫码登录支持。",
+          "updated_at": "2026-12-15T06:17:40Z",
+          "os_min_version": "1.2.0",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.5.12/MeowTV_01_fnos_x86_1.5.12.fpk",
+              "sha256": "851d4eeced8295a321860c187133194d6213f78b352ee3eea5dc9e8785bd584f",
+              "size": 47496173
+            },
+            "arm": {
+              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.5.12/MeowTV_01_fnos_arm_1.5.12.fpk",
+              "sha256": "50e8c3225d03303e40f77bbcb188f6004472c5347398a81030190b1bb8f87b85",
+              "size": 45834067
             }
           }
         }
