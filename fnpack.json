@@ -93,23 +93,6 @@
       "is_docker": false,
       "service_port": "30010",
       "releases": {
-        "1.5.8": {
-          "changelog": "1. 新增 vbox/Fongmi 短名格式 JS 源兼容，导入后能搜能播。\n2. 应用内新增帮助与使用指南，AI 面板可直接查「怎么用」。\n3. 竖屏首页支持左右滑动切换分类，顶栏搜索框移到右侧。\n4. 片库 SMB 支持两级目录浏览，方括号与四位集号能识别。\n5. 片库与背景图新增删除入口，按钮位置不再挡住操作。\n6. 弹幕时钟改用墙钟，长时间播放弹幕不再偏晚。\n7. iOS 原生播放器适配安全区，弹幕不再压到刘海与圆角。\n8. 原生播放器底栏新增回播放页按钮，电视端删除按钮加大。\n9. 竖屏多仓与统计弹框贴合按钮，直播返回键不再与底栏重叠。",
-          "updated_at": "2026-12-11T02:18:15Z",
-          "os_min_version": "1.2.0",
-          "packages": {
-            "x86": {
-              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.5.8/MeowTV_01_fnos_x86_1.5.8.fpk",
-              "sha256": "7b80ae717cc73c675fd7bef824f16598ec1d3648062c255dd967d1cd0fb637e1",
-              "size": 47069337
-            },
-            "arm": {
-              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.5.8/MeowTV_01_fnos_arm_1.5.8.fpk",
-              "sha256": "399829eb9b468efd78aa473a7fbee4391e2d94bb68ce77df774f63bf8adec266",
-              "size": 45407240
-            }
-          }
-        },
         "1.5.9": {
           "changelog": "1. 新增应用内网络出口：支持 HTTP/SOCKS5 代理与安全 DNS，PC、TV、Docker 都能配置。\n2. TV 原生播放支持走应用内代理中转，受限网络下更容易播放。\n3. TV 统一 Fongmi 兼容层，补齐常用 JS 全局与模块探测，HGhubX 源可直接运行。\n4. TV 新增 Node drpy 执行通道，可按站点选择 .js 引擎运行。\n5. Park 源补齐 http.request 与初始化调用，更多 Park 格式源能搜能播。\n6. 手动搜索弹幕改走独立搜索接口并并发查询多个源，慢源不再拖住结果，空结果只短暂缓存。\n7. 修复 TV 弹幕搜索与跳时间弹框的焦点和返回键问题。\n8. QQ 机器人可识别群友图片提问，支持多群图片群发与定时发送。\n9. 新增多仓聚合导入：肥猫、脚本源、18no、Fndepot、aiwex 五个仓库共 348 站，可先探测再切换。\n10. 多仓地址支持相对路径，插件更新识别更稳。",
           "updated_at": "2026-12-12T07:09:25Z",
@@ -175,6 +158,23 @@
               "download_url": "https://github.com/upchr/meow/releases/download/release-v1.5.13/MeowTV_01_fnos_arm_1.5.13.fpk",
               "sha256": "c0d66393313487a99d3b34a230caf46435a8aa2c854f07a20da3689e38faf9ed",
               "size": 45854892
+            }
+          }
+        },
+        "1.5.14": {
+          "changelog": "1. 片库新增 Alist / OpenList，支持账号或令牌登录与 Range 播放\n2. 片库支持目录密码、分享链接、片库内搜索并适配 TV 方向键\n3. drpy 接入 HPP 引擎，hppSources 可直接指向 manifest 清单\n4. 源配置补齐 FongMi 跳转、相对路径、压缩解码与 jar 跳转\n5. 设置页适配竖屏，网络、直播源与连接设置布局收口\n6. 网盘登录入口移到「搜索与源」，设置文案精简并直达相关文档\n7. 加密源熔断只作用于加密源，普通源不再被误禁用\n8. 熔断报错页可直达诊断中心解禁，源健康弹框支持单源解禁\n9. 修复从搜索页进入详情后需要按两次返回的问题\n10. QQ 群机器人升级长期记忆、运营面板、富媒体卡片与故障取证",
+          "updated_at": "2026-12-17T11:52:15Z",
+          "os_min_version": "1.2.0",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.5.14/MeowTV_01_fnos_x86_1.5.14.fpk",
+              "sha256": "e9e132f83fa7c8a0f3595443ce0b4e785c25837aa76823fea2a37236619e8602",
+              "size": 47560914
+            },
+            "arm": {
+              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.5.14/MeowTV_01_fnos_arm_1.5.14.fpk",
+              "sha256": "82d07e04226a211ee929811fac58bc5cf3e89d7485cb77ff1d761d786d357458",
+              "size": 45887745
             }
           }
         }
