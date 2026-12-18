@@ -93,23 +93,6 @@
       "is_docker": false,
       "service_port": "30010",
       "releases": {
-        "1.5.9": {
-          "changelog": "1. 新增应用内网络出口：支持 HTTP/SOCKS5 代理与安全 DNS，PC、TV、Docker 都能配置。\n2. TV 原生播放支持走应用内代理中转，受限网络下更容易播放。\n3. TV 统一 Fongmi 兼容层，补齐常用 JS 全局与模块探测，HGhubX 源可直接运行。\n4. TV 新增 Node drpy 执行通道，可按站点选择 .js 引擎运行。\n5. Park 源补齐 http.request 与初始化调用，更多 Park 格式源能搜能播。\n6. 手动搜索弹幕改走独立搜索接口并并发查询多个源，慢源不再拖住结果，空结果只短暂缓存。\n7. 修复 TV 弹幕搜索与跳时间弹框的焦点和返回键问题。\n8. QQ 机器人可识别群友图片提问，支持多群图片群发与定时发送。\n9. 新增多仓聚合导入：肥猫、脚本源、18no、Fndepot、aiwex 五个仓库共 348 站，可先探测再切换。\n10. 多仓地址支持相对路径，插件更新识别更稳。",
-          "updated_at": "2026-12-12T07:09:25Z",
-          "os_min_version": "1.2.0",
-          "packages": {
-            "x86": {
-              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.5.9/MeowTV_01_fnos_x86_1.5.9.fpk",
-              "sha256": "39bb68e884da3cda100169d9c35c37b622495a3b2ad672b80f60351e35fe5f04",
-              "size": 47121250
-            },
-            "arm": {
-              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.5.9/MeowTV_01_fnos_arm_1.5.9.fpk",
-              "sha256": "50accbeafcd5efba8440919072286310a8b8d15db2e6370258bc19302d531e2e",
-              "size": 45457702
-            }
-          }
-        },
         "1.5.11": {
           "changelog": "1. 投屏到电视后，接收端无源也能播放，保留进度与弹幕。\n2. 接收端可自主切换上一集、下一集或从选集挑选。\n3. 白屏、解码失败或连接断开会明确提示，可重试或退出。\n4. 投屏面板记住上次设备并在列表置顶标注。\n5. TV 弹幕搜索弹框左右键只在分类胶囊内移动。\n6. 补齐加密源 JVM 宿主桩与常用加密兜底，更多 Guard 源可搜可播。",
           "updated_at": "2026-12-13T07:31:12Z",
@@ -175,6 +158,23 @@
               "download_url": "https://github.com/upchr/meow/releases/download/release-v1.5.14/MeowTV_01_fnos_arm_1.5.14.fpk",
               "sha256": "82d07e04226a211ee929811fac58bc5cf3e89d7485cb77ff1d761d786d357458",
               "size": 45887745
+            }
+          }
+        },
+        "1.6.0": {
+          "changelog": "1. 电视端搜索响应更快，首屏更早返回，慢源收尾更准\n2. 返回详情页后搜索结果保留，缩写与别名可覆盖更多片名\n3. 播放失败时在进度条上方提示，可直接刷新或重播并恢复播放\n4. 内置红果短剧源，短剧搜索和播放入口更直接\n5. 弹幕优先使用源自带内容，切集隔离与手动选择更稳定\n6. 优化弹幕空态、预取和屏蔽，减少切换剧集时的闪现\n7. 诊断中心默认展示本机环境，补充运行时、内核与网络状态\n8. 诊断页切换标签只刷新当前标签，减少重复检测和等待\n9. 部分加密源的代理地址与分片播放兼容性更稳\n10. 机器人问答补充群上下文、FAQ 守门、告警冷却与源地址编码",
+          "updated_at": "2026-12-18T08:47:34Z",
+          "os_min_version": "1.2.0",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.6.0/MeowTV_01_fnos_x86_1.6.0.fpk",
+              "sha256": "deac1da4da35810b76469d5ff6076e71e1a72dae542508ae8afa9f0318478d0e",
+              "size": 47821668
+            },
+            "arm": {
+              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.6.0/MeowTV_01_fnos_arm_1.6.0.fpk",
+              "sha256": "0362dde30d1b1d18e7f1cb2ee204f5b27b105ca84d520dfd36b0feed4b3d7453",
+              "size": 46153528
             }
           }
         }
