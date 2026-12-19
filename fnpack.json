@@ -93,23 +93,6 @@
       "is_docker": false,
       "service_port": "30010",
       "releases": {
-        "1.5.11": {
-          "changelog": "1. 投屏到电视后，接收端无源也能播放，保留进度与弹幕。\n2. 接收端可自主切换上一集、下一集或从选集挑选。\n3. 白屏、解码失败或连接断开会明确提示，可重试或退出。\n4. 投屏面板记住上次设备并在列表置顶标注。\n5. TV 弹幕搜索弹框左右键只在分类胶囊内移动。\n6. 补齐加密源 JVM 宿主桩与常用加密兜底，更多 Guard 源可搜可播。",
-          "updated_at": "2026-12-13T07:31:12Z",
-          "os_min_version": "1.2.0",
-          "packages": {
-            "x86": {
-              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.5.11/MeowTV_01_fnos_x86_1.5.11.fpk",
-              "sha256": "fd8c1e7d85e1765f1a6daffddfc2f4942c538e24b9fe82616d385ecd0d46c54c",
-              "size": 47145496
-            },
-            "arm": {
-              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.5.11/MeowTV_01_fnos_arm_1.5.11.fpk",
-              "sha256": "753d1fcc378f2308a82354e8082f308a0b95a23575c80b32c8fe610fd950526a",
-              "size": 45490158
-            }
-          }
-        },
         "1.5.12": {
           "changelog": "1. iOS 端新增支持加密源包解密。\n2. 反复失败的源自动跳过并记录。\n3. 网络层、代理层体验优化：代理与安全 DNS 在四端统一配置，开启代理时播放会一并中转。\n4. 设置页新增诊断中心，支持一键排障。\n5. 运行日志复制与导出功能完善，TV 可扫码把日志推到手机上下载。\n6. 各端对齐 TV 网盘夸克扫码登录支持。",
           "updated_at": "2026-12-15T06:17:40Z",
@@ -175,6 +158,23 @@
               "download_url": "https://github.com/upchr/meow/releases/download/release-v1.6.0/MeowTV_01_fnos_arm_1.6.0.fpk",
               "sha256": "0362dde30d1b1d18e7f1cb2ee204f5b27b105ca84d520dfd36b0feed4b3d7453",
               "size": 46153528
+            }
+          }
+        },
+        "1.6.1": {
+          "changelog": "1. 电脑端插件下载换线后不再卡在 99%，取消安装也能及时停止\n2. 弹幕手动选择来源显示更准确，平台名称和直取结果更稳定\n3. 投影仪端运行时的安装、卸载和状态刷新更及时\n4. 投影仪端红果短剧站点恢复正常显示\n5. 投影仪桌面应用列表显示横版应用图标\n6. 投影仪端红果短剧黑屏有声时提示切换原生播放并正常出画\n7. 播放失败页的「技术详情」支持遥控器方向键选中展开",
+          "updated_at": "2026-12-19T02:03:25Z",
+          "os_min_version": "1.2.0",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.6.1/MeowTV_01_fnos_x86_1.6.1.fpk",
+              "sha256": "e96d0b16866e6f86a9099065fa40f90267aafebc6f21fecf064250b68debf230",
+              "size": 47824551
+            },
+            "arm": {
+              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.6.1/MeowTV_01_fnos_arm_1.6.1.fpk",
+              "sha256": "089072bf59572e2a3c5353b12aac76009379283a7e3b315aaa0162d3dcba7ab7",
+              "size": 46155020
             }
           }
         }
