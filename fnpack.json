@@ -93,23 +93,6 @@
       "is_docker": false,
       "service_port": "30010",
       "releases": {
-        "1.5.13": {
-          "changelog": "1. 电脑端补齐网盘登录：夸克、UC、百度、阿里、123、迅雷、光鸭可选，播放遇到未登录自动弹出登录框。\n2. 源包里混进坏类不再连带整包几十个站一起打不开，缺的类会自动补齐。\n3. 域名解析失败时自动走安全 DNS 兜底并短暂熔断，避免所有源同时解析失败。\n4. 诊断中心新增「源可用性」与「JVM 转换」两项体检。\n5. 网盘登录入口移到设置的「播放」区，备份与诊断拆成两行，按钮支持遥控器方向键。\n6. 桌面端插件残留目录识别更准，升级后不再把旧目录误当成有效插件。",
-          "updated_at": "2026-12-15T12:08:04Z",
-          "os_min_version": "1.2.0",
-          "packages": {
-            "x86": {
-              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.5.13/MeowTV_01_fnos_x86_1.5.13.fpk",
-              "sha256": "c4ecf2b1296426594341e2e6c67839b7fc665b218d42da2e5062e25872e908e7",
-              "size": 47518040
-            },
-            "arm": {
-              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.5.13/MeowTV_01_fnos_arm_1.5.13.fpk",
-              "sha256": "c0d66393313487a99d3b34a230caf46435a8aa2c854f07a20da3689e38faf9ed",
-              "size": 45854892
-            }
-          }
-        },
         "1.5.14": {
           "changelog": "1. 片库新增 Alist / OpenList，支持账号或令牌登录与 Range 播放\n2. 片库支持目录密码、分享链接、片库内搜索并适配 TV 方向键\n3. drpy 接入 HPP 引擎，hppSources 可直接指向 manifest 清单\n4. 源配置补齐 FongMi 跳转、相对路径、压缩解码与 jar 跳转\n5. 设置页适配竖屏，网络、直播源与连接设置布局收口\n6. 网盘登录入口移到「搜索与源」，设置文案精简并直达相关文档\n7. 加密源熔断只作用于加密源，普通源不再被误禁用\n8. 熔断报错页可直达诊断中心解禁，源健康弹框支持单源解禁\n9. 修复从搜索页进入详情后需要按两次返回的问题\n10. QQ 群机器人升级长期记忆、运营面板、富媒体卡片与故障取证",
           "updated_at": "2026-12-17T11:52:15Z",
@@ -175,6 +158,23 @@
               "download_url": "https://github.com/upchr/meow/releases/download/release-v1.6.2/MeowTV_01_fnos_arm_1.6.2.fpk",
               "sha256": "d9341d987607e436749fe6d04ecd80500b84c7087dca67f2b1ada2a89dc8273a",
               "size": 46185865
+            }
+          }
+        },
+        "1.6.3": {
+          "changelog": "1. 修复部分 Mac 用户在线安装插件失败、后端启动超时的问题\n2. 在线安装前会校验插件是否适配当前设备，避免装错平台版本\n3. 修复 Docker 部署导入部分猫源时后端异常退出的问题",
+          "updated_at": "2026-12-20T08:16:00Z",
+          "os_min_version": "1.2.0",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.6.3/MeowTV_01_fnos_x86_1.6.3.fpk",
+              "sha256": "95ab6b34b7da264f95660df809fb4c977e74afa708b6c487835a8e671fb52464",
+              "size": 47854250
+            },
+            "arm": {
+              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.6.3/MeowTV_01_fnos_arm_1.6.3.fpk",
+              "sha256": "9c3549d5da2e43952a3de7b2d09bb31a8b0741d34e2aae1073562bcdae1cdf5b",
+              "size": 46189639
             }
           }
         }
