@@ -93,23 +93,6 @@
       "is_docker": false,
       "service_port": "30010",
       "releases": {
-        "1.5.14": {
-          "changelog": "1. 片库新增 Alist / OpenList，支持账号或令牌登录与 Range 播放\n2. 片库支持目录密码、分享链接、片库内搜索并适配 TV 方向键\n3. drpy 接入 HPP 引擎，hppSources 可直接指向 manifest 清单\n4. 源配置补齐 FongMi 跳转、相对路径、压缩解码与 jar 跳转\n5. 设置页适配竖屏，网络、直播源与连接设置布局收口\n6. 网盘登录入口移到「搜索与源」，设置文案精简并直达相关文档\n7. 加密源熔断只作用于加密源，普通源不再被误禁用\n8. 熔断报错页可直达诊断中心解禁，源健康弹框支持单源解禁\n9. 修复从搜索页进入详情后需要按两次返回的问题\n10. QQ 群机器人升级长期记忆、运营面板、富媒体卡片与故障取证",
-          "updated_at": "2026-12-17T11:52:15Z",
-          "os_min_version": "1.2.0",
-          "packages": {
-            "x86": {
-              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.5.14/MeowTV_01_fnos_x86_1.5.14.fpk",
-              "sha256": "e9e132f83fa7c8a0f3595443ce0b4e785c25837aa76823fea2a37236619e8602",
-              "size": 47560914
-            },
-            "arm": {
-              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.5.14/MeowTV_01_fnos_arm_1.5.14.fpk",
-              "sha256": "82d07e04226a211ee929811fac58bc5cf3e89d7485cb77ff1d761d786d357458",
-              "size": 45887745
-            }
-          }
-        },
         "1.6.0": {
           "changelog": "1. 电视端搜索响应更快，首屏更早返回，慢源收尾更准\n2. 返回详情页后搜索结果保留，缩写与别名可覆盖更多片名\n3. 播放失败时在进度条上方提示，可直接刷新或重播并恢复播放\n4. 内置红果短剧源，短剧搜索和播放入口更直接\n5. 弹幕优先使用源自带内容，切集隔离与手动选择更稳定\n6. 优化弹幕空态、预取和屏蔽，减少切换剧集时的闪现\n7. 诊断中心默认展示本机环境，补充运行时、内核与网络状态\n8. 诊断页切换标签只刷新当前标签，减少重复检测和等待\n9. 部分加密源的代理地址与分片播放兼容性更稳\n10. 机器人问答补充群上下文、FAQ 守门、告警冷却与源地址编码",
           "updated_at": "2026-12-18T08:47:34Z",
@@ -175,6 +158,23 @@
               "download_url": "https://github.com/upchr/meow/releases/download/release-v1.6.3/MeowTV_01_fnos_arm_1.6.3.fpk",
               "sha256": "9c3549d5da2e43952a3de7b2d09bb31a8b0741d34e2aae1073562bcdae1cdf5b",
               "size": 46189639
+            }
+          }
+        },
+        "1.6.4": {
+          "changelog": "1. 修复 Mac 电脑在线更新时错误显示并下载 Windows 安装包的问题\n2. 修复 Mac 电脑在线更新未按芯片类型匹配安装包的问题\n3. 修复 Mac 电脑检查插件更新时可能显示其他平台版本的问题\n4. Windows 与 Mac 的应用更新和插件更新均按本机平台匹配版本",
+          "updated_at": "2026-12-20T09:51:55Z",
+          "os_min_version": "1.2.0",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.6.4/MeowTV_01_fnos_x86_1.6.4.fpk",
+              "sha256": "9514f20d05c64b91d54591e966eb7c72f25d5c789d3deb68edad3e26e40af87e",
+              "size": 47848273
+            },
+            "arm": {
+              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.6.4/MeowTV_01_fnos_arm_1.6.4.fpk",
+              "sha256": "502f02deaf7948c4e5262d703280169262237ed3317f39c2874060655e5f3caa",
+              "size": 46187280
             }
           }
         }
