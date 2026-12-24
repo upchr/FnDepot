@@ -93,23 +93,6 @@
       "is_docker": false,
       "service_port": "30010",
       "releases": {
-        "1.6.1": {
-          "changelog": "1. 电脑端插件下载换线后不再卡在 99%，取消安装也能及时停止\n2. 弹幕手动选择来源显示更准确，平台名称和直取结果更稳定\n3. 投影仪端运行时的安装、卸载和状态刷新更及时\n4. 投影仪端红果短剧站点恢复正常显示\n5. 投影仪桌面应用列表显示横版应用图标\n6. 投影仪端红果短剧黑屏有声时提示切换原生播放并正常出画\n7. 播放失败页的「技术详情」支持遥控器方向键选中展开",
-          "updated_at": "2026-12-19T02:03:25Z",
-          "os_min_version": "1.2.0",
-          "packages": {
-            "x86": {
-              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.6.1/MeowTV_01_fnos_x86_1.6.1.fpk",
-              "sha256": "e96d0b16866e6f86a9099065fa40f90267aafebc6f21fecf064250b68debf230",
-              "size": 47824551
-            },
-            "arm": {
-              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.6.1/MeowTV_01_fnos_arm_1.6.1.fpk",
-              "sha256": "089072bf59572e2a3c5353b12aac76009379283a7e3b315aaa0162d3dcba7ab7",
-              "size": 46155020
-            }
-          }
-        },
         "1.6.2": {
           "changelog": "1. 支持猫源整包配置源，导入入口地址后即可使用其中的全部站点\n2. 猫源支持搜索、分类、详情与播放，多个清晰度可自由切换\n3. 猫源视频拖动进度更顺畅，分段加载与画面起播更稳定\n4. 电视端可直接播放猫源视频，页面与原生播放器均可正常出画\n5. 电脑端、电视端、手机端和服务器端均已支持导入猫源\n6. 猫源站点沿用现有配置源入口，支持导入预览、合并与冲突处理\n7. 红果短剧弹幕按当前集精准匹配，切集后减少错集弹幕",
           "updated_at": "2026-12-19T04:43:27Z",
@@ -175,6 +158,23 @@
               "download_url": "https://github.com/upchr/meow/releases/download/release-v1.6.7/MeowTV_01_fnos_arm_1.6.7.fpk",
               "sha256": "dc0034921458ff3915bbce919173295dbdfcfc49da6ca601b73f79745f527460",
               "size": 46255129
+            }
+          }
+        },
+        "1.6.9": {
+          "changelog": "1. 新增网盘片库，支持夸克、UC、百度、阿里、123、115 等网盘直接浏览与播放\n2. 网盘登录支持扫码、手机粘贴页与 Cookie 登录，凭据加密保存并支持 Token 自动刷新\n3. 网盘片库支持手动搜索选择豆瓣条目，优化课程类视频分组与搜刮匹配\n4. 新增 B 站内置源，支持账号登录并覆盖首页、分区、排行、搜索、详情、UP 空间与历史\n5. B 站播放页新增倍速菜单、画质切换、弹幕管理、三连互动与官方片头片尾开关\n6. B 站支持高能进度条、断点续播提示、稍后再看与收藏管理\n7. 直播支持网页直播频道与遥控器虚拟鼠标，电视端可浏览央视网等网页直播\n8. 直播源支持逐线路请求头，并可读取台标、节目单与回看地址\n9. 直播频道列表支持搜索、收藏、隐藏不可播与遥控器数字键换台，并显示源验活摘要\n10. 设置页可从 TVBox 或源包导入直播源，优化电视端流代理速度减少卡顿",
+          "updated_at": "2026-12-24T12:00:50Z",
+          "os_min_version": "1.2.0",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.6.9/MeowTV_01_fnos_x86_1.6.9.fpk",
+              "sha256": "e91819b5ef2287dfa807d0861394194a34f1154cf4b8222e52c578d326ba2273",
+              "size": 48148709
+            },
+            "arm": {
+              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.6.9/MeowTV_01_fnos_arm_1.6.9.fpk",
+              "sha256": "597545f14dd10488934b2e28c1fccb4493bc08a267dfe784ce8ccdbeeee7db93",
+              "size": 46486058
             }
           }
         }
