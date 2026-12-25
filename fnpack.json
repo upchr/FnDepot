@@ -93,23 +93,6 @@
       "is_docker": false,
       "service_port": "30010",
       "releases": {
-        "1.6.2": {
-          "changelog": "1. 支持猫源整包配置源，导入入口地址后即可使用其中的全部站点\n2. 猫源支持搜索、分类、详情与播放，多个清晰度可自由切换\n3. 猫源视频拖动进度更顺畅，分段加载与画面起播更稳定\n4. 电视端可直接播放猫源视频，页面与原生播放器均可正常出画\n5. 电脑端、电视端、手机端和服务器端均已支持导入猫源\n6. 猫源站点沿用现有配置源入口，支持导入预览、合并与冲突处理\n7. 红果短剧弹幕按当前集精准匹配，切集后减少错集弹幕",
-          "updated_at": "2026-12-19T04:43:27Z",
-          "os_min_version": "1.2.0",
-          "packages": {
-            "x86": {
-              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.6.2/MeowTV_01_fnos_x86_1.6.2.fpk",
-              "sha256": "d507cc1771c4fecc07d69af6bed6058d8f7d6abe35fe419e652843cc96b76ea5",
-              "size": 47844470
-            },
-            "arm": {
-              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.6.2/MeowTV_01_fnos_arm_1.6.2.fpk",
-              "sha256": "d9341d987607e436749fe6d04ecd80500b84c7087dca67f2b1ada2a89dc8273a",
-              "size": 46185865
-            }
-          }
-        },
         "1.6.3": {
           "changelog": "1. 修复部分 Mac 用户在线安装插件失败、后端启动超时的问题\n2. 在线安装前会校验插件是否适配当前设备，避免装错平台版本\n3. 修复 Docker 部署导入部分猫源时后端异常退出的问题",
           "updated_at": "2026-12-20T08:16:00Z",
@@ -175,6 +158,23 @@
               "download_url": "https://github.com/upchr/meow/releases/download/release-v1.6.9/MeowTV_01_fnos_arm_1.6.9.fpk",
               "sha256": "597545f14dd10488934b2e28c1fccb4493bc08a267dfe784ce8ccdbeeee7db93",
               "size": 46486058
+            }
+          }
+        },
+        "1.6.10": {
+          "changelog": "1. 修复红果短剧部分内容详情打不开、播放失败的问题\n2. 点播视频支持 FLV 格式播放，遇到这类片源也能正常观看\n3. 安卓端网页直播支持方向键边缘滚动和逐级返回，长按返回键回到猫窝\n4. 修复投影仪上 B 站首页与推荐内容加载失败的问题\n5. B 站播放页更多推荐改为底部横向卡片轨道，保留 40 条并修复浮层方向键误操作\n6. 安卓端红果短剧与 B 站引擎支持在线更新和一键回滚，无需重装应用\n7. 安卓端运行时模块支持自动检查更新、显示版本号和更新红点，补充应用图标与横版横幅\n8. 优化安卓端临时文件与临时目录处理，减少搜索播放异常并改进缺失源包提示\n9. 修复安卓端导入部分源包后偶发启动闪退的问题，启动更稳定\n10. QQ 群机器人更新聚合源问答信息，支持查询 9 个聚合源仓库",
+          "updated_at": "2026-12-25T05:05:07Z",
+          "os_min_version": "1.2.0",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.6.10/MeowTV_01_fnos_x86_1.6.10.fpk",
+              "sha256": "7aa68c8abde69fe88bb038d10066c6167e254d3ae747125fcdd564f06807d064",
+              "size": 48035520
+            },
+            "arm": {
+              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.6.10/MeowTV_01_fnos_arm_1.6.10.fpk",
+              "sha256": "43ac436cc1a0001d33633f9f88cf1d2b744f7202766e4d1530ec4609e370ca90",
+              "size": 46369441
             }
           }
         }
