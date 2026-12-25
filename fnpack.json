@@ -93,23 +93,6 @@
       "is_docker": false,
       "service_port": "30010",
       "releases": {
-        "1.6.3": {
-          "changelog": "1. 修复部分 Mac 用户在线安装插件失败、后端启动超时的问题\n2. 在线安装前会校验插件是否适配当前设备，避免装错平台版本\n3. 修复 Docker 部署导入部分猫源时后端异常退出的问题",
-          "updated_at": "2026-12-20T08:16:00Z",
-          "os_min_version": "1.2.0",
-          "packages": {
-            "x86": {
-              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.6.3/MeowTV_01_fnos_x86_1.6.3.fpk",
-              "sha256": "95ab6b34b7da264f95660df809fb4c977e74afa708b6c487835a8e671fb52464",
-              "size": 47854250
-            },
-            "arm": {
-              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.6.3/MeowTV_01_fnos_arm_1.6.3.fpk",
-              "sha256": "9c3549d5da2e43952a3de7b2d09bb31a8b0741d34e2aae1073562bcdae1cdf5b",
-              "size": 46189639
-            }
-          }
-        },
         "1.6.4": {
           "changelog": "1. 修复 Mac 电脑在线更新时错误显示并下载 Windows 安装包的问题\n2. 修复 Mac 电脑在线更新未按芯片类型匹配安装包的问题\n3. 修复 Mac 电脑检查插件更新时可能显示其他平台版本的问题\n4. Windows 与 Mac 的应用更新和插件更新均按本机平台匹配版本",
           "updated_at": "2026-12-20T09:51:55Z",
@@ -175,6 +158,23 @@
               "download_url": "https://github.com/upchr/meow/releases/download/release-v1.6.10/MeowTV_01_fnos_arm_1.6.10.fpk",
               "sha256": "43ac436cc1a0001d33633f9f88cf1d2b744f7202766e4d1530ec4609e370ca90",
               "size": 46369441
+            }
+          }
+        },
+        "1.6.11": {
+          "changelog": "1. 优化移动端片库加载，外出时局域网片库不可达也会在数秒内结束等待\n2. 片库本地与网盘页签分开加载，缓存页签打开不再等待片库探测\n3. 观看历史统计栏四项平分宽度，数据展示更整齐\n4. 首页筛选条最多展示两行，支持每行横滑，更多筛选项收进弹框\n5. 修复首页切换片源后筛选条串源或从详情返回延迟显示的问题\n6. 修复红果短剧冷启动时分类加载失败或只剩兜底内容的问题\n7. 修复部分源站请求失败时首页误标为离线的问题\n8. 修复电视端首页筛选焦点框被裁切的问题\n9. 精简电视端本机执行设置，移除重复导入入口，源包统一在搜索与源导入\n10. 设置页完成源导入或切换仓库后自动定位到导入预览",
+          "updated_at": "2026-12-25T10:17:35Z",
+          "os_min_version": "1.2.0",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.6.11/MeowTV_01_fnos_x86_1.6.11.fpk",
+              "sha256": "7cd1323548406dadcaeb7e9243ac51b8a20e76297b6217dec14ed7e319bb76ec",
+              "size": 48038358
+            },
+            "arm": {
+              "download_url": "https://github.com/upchr/meow/releases/download/release-v1.6.11/MeowTV_01_fnos_arm_1.6.11.fpk",
+              "sha256": "fc85eb93ee447a0600306f3f3fec355c35eed4a550afe89bf9b379dfc7fb3acc",
+              "size": 46370426
             }
           }
         }
